@@ -42,5 +42,9 @@ class Board:
 
         return False
 
+    def save_result(self, data) -> None:
+        with open("result.txt", "a", encoding="utf-8") as f:
+            f.write(data + "\n")
+
     def __str__(self) -> str:
         return f"Объект игрового поля размером {self.field_size}x{self.field_size}"
